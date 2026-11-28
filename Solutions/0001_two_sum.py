@@ -3,7 +3,7 @@
 https://leetcode.com/problems/two-sum/
 Difficulty: Easy
 Topics: Array, Hash Table
-Approach: Loop through, save previous val to dictionay (val -> index), find remainder and then check if targe is met.
+Approach: Loop through, save previous val to dictionay (val -> index), find remainder and then check if target is met.
 Time: O(n)
 Space: O(n)
 """
