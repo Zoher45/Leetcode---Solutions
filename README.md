@@ -1,3 +1,3 @@
 README
 
-- Leetcode soltion all done by hand - no AI.
+- Leetcode solutions, all done by hand - no AI.
