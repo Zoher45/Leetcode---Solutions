@@ -1,3 +1,28 @@
-README
+# LeetCode Solutions
 
-- Leetcode solutions, all done by hand - no AI.
+LeetCode solutions, all done by hand - no AI.
+
+## Structure
+
+One file per problem in `Solutions/`, named `<number>_<title>.py`
+(e.g. `0001_two_sum.py`).
+
+Each file starts with the problem link, difficulty, topics, approach and
+time/space complexity, and can be run directly to check the solution against
+example test cases:
+
+```bash
+python3 Solutions/0001_two_sum.py
+```
+
+## Solved
+
+<!-- SOLVED:START -->
+
+Total solved: **1**
+
+| # | Problem                                           | Solution                            | Difficulty | Topics            | Time | Space |
+| - | ------------------------------------------------- | ----------------------------------- | ---------- | ----------------- | ---- | ----- |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Python](Solutions/0001_two_sum.py) | Easy       | Array, Hash Table | O(n) | O(n)  |
+
+<!-- SOLVED:END -->
