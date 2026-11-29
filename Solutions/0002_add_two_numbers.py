@@ -6,8 +6,8 @@ Topics: Linked List, Math, Recursion
 Approach: Create NodeList for returned list 
         -> Traverse through both list
         -> Add to node sum from both/or from l1 & l2
-        -> If carry move to next cycle
-Add nodeSum to node and go to next node
+        -> If carry, move to next cycle
+        -> Add nodeSum to total node and go to next node
 Time: O(max(m,n))
 Space: O(1)
 """
