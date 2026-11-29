@@ -19,11 +19,12 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **2**
+Total solved: **3**
 
-| # | Problem                                                               | Solution                                      | Difficulty | Topics            | Time | Space |
-| - | --------------------------------------------------------------------- | --------------------------------------------- | ---------- | ----------------- | ---- | ----- |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/)                     | [Python](Solutions/0001_two_sum.py)           | Easy       | Array, Hash Table | O(n) | O(n)  |
-| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [Python](Solutions/0009_palindrome_number.py) | Easy       | Math              | O(n) | O(n)  |
+| #  | Problem                                                               | Solution                                      | Difficulty | Topics                   | Time | Space |
+| -- | --------------------------------------------------------------------- | --------------------------------------------- | ---------- | ------------------------ | ---- | ----- |
+| 1  | [Two Sum](https://leetcode.com/problems/two-sum/)                     | [Python](Solutions/0001_two_sum.py)           | Easy       | Array, Hash Table        | O(n) | O(n)  |
+| 9  | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [Python](Solutions/0009_palindrome_number.py) | Easy       | Math                     | O(n) | O(n)  |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)   | [Python](Solutions/0013_roman_to_integer.py)  | Easy       | Hash Table, Math, String | O(n) | O(1)  |
 
 <!-- SOLVED:END -->
