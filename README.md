@@ -19,14 +19,15 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **5**
+Total solved: **6**
 
-| #  | Problem                                                                         | Solution                                           | Difficulty | Topics                       | Time        | Space |
-| -- | ------------------------------------------------------------------------------- | -------------------------------------------------- | ---------- | ---------------------------- | ----------- | ----- |
-| 1  | [Two Sum](https://leetcode.com/problems/two-sum/)                               | [Python](Solutions/0001_two_sum.py)                | Easy       | Array, Hash Table            | O(n)        | O(n)  |
-| 2  | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)               | [Python](Solutions/0002_add_two_numbers.py)        | Medium     | Linked List, Math, Recursion | O(max(m,n)) | O(1)  |
-| 9  | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)           | [Python](Solutions/0009_palindrome_number.py)      | Easy       | Math                         | O(n)        | O(n)  |
-| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)             | [Python](Solutions/0013_roman_to_integer.py)       | Easy       | Hash Table, Math, String     | O(n)        | O(1)  |
-| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [Python](Solutions/0021_merge_two_sorted_lists.py) | Easy       | Linked List, Recursion       | O(n+m)      | O(1)  |
+| #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                             | Time             | Space        |
+| -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | ---------------------------------- | ---------------- | ------------ |
+| 1  | [Two Sum](https://leetcode.com/problems/two-sum/)                                                                               | [Python](Solutions/0001_two_sum.py)                                        | Easy       | Array, Hash Table                  | O(n)             | O(n)         |
+| 2  | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)                                                               | [Python](Solutions/0002_add_two_numbers.py)                                | Medium     | Linked List, Math, Recursion       | O(max(m,n))      | O(1)         |
+| 3  | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Python](Solutions/0003_longest_substring_without_repeating_characters.py) | Medium     | Hash Table, String, Sliding Window | O(n * min(n, m)) | O(min(n, m)) |
+| 9  | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                                                           | [Python](Solutions/0009_palindrome_number.py)                              | Easy       | Math                               | O(n)             | O(n)         |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)                                                             | [Python](Solutions/0013_roman_to_integer.py)                               | Easy       | Hash Table, Math, String           | O(n)             | O(1)         |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                                 | [Python](Solutions/0021_merge_two_sorted_lists.py)                         | Easy       | Linked List, Recursion             | O(n+m)           | O(1)         |
 
 <!-- SOLVED:END -->
