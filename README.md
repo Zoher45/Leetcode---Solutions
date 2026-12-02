@@ -19,7 +19,7 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **7**
+Total solved: **8**
 
 | #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                             | Time             | Space        |
 | -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | ---------------------------------- | ---------------- | ------------ |
@@ -28,6 +28,7 @@ Total solved: **7**
 | 3  | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Python](Solutions/0003_longest_substring_without_repeating_characters.py) | Medium     | Hash Table, String, Sliding Window | O(n * min(n, m)) | O(min(n, m)) |
 | 9  | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                                                           | [Python](Solutions/0009_palindrome_number.py)                              | Easy       | Math                               | O(n)             | O(n)         |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)                                                             | [Python](Solutions/0013_roman_to_integer.py)                               | Easy       | Hash Table, Math, String           | O(n)             | O(1)         |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)                                                   | [Python](Solutions/0014_longest_common_prefix.py)                          | Easy       | Array, String, Trie                | O(m*n)           | O(m)         |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)                                                           | [Python](Solutions/0020_valid_parentheses.py)                              | Easy       | String, Stack, Bracket Sequences   | O(n)             | O(n)         |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                                 | [Python](Solutions/0021_merge_two_sorted_lists.py)                         | Easy       | Linked List, Recursion             | O(n+m)           | O(1)         |
 
