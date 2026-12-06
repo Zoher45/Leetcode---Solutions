@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-LeetCode solutions, all done by hand - no AI.
+LeetCode solutions written by hand, guided by a Socratic AI tutor skill ([leetcode-tutor](.github/skills/leetcode-tutor/SKILL.md)) that gives hints and questions without writing or fixing solution code.
 
 ## Structure
 
