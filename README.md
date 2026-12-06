@@ -19,7 +19,7 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **11**
+Total solved: **12**
 
 | #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                                              | Time             | Space        |
 | -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ---------------- | ------------ |
@@ -29,6 +29,7 @@ Total solved: **11**
 | 4  | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/)                                       | [Python](Solutions/0004_median_of_two_sorted_arrays.py)                    | Hard       | Array, Binary Search, Divide and Conquer            | O(log(min(m,n))) | O(1)         |
 | 5  | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)                                   | [Python](Solutions/0005_longest_palindromic_substring.py)                  | Medium     | Two Pointers, String, Dynamic Programming, Manacher | O(n^2)           | O(n)         |
 | 6  | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/)                                                           | [Python](Solutions/0006_zigzag_conversion.py)                              | Medium     | String                                              | O(n)             | O(n)         |
+| 7  | [Reverse Integer](https://leetcode.com/problems/reverse-integer/)                                                               | [Python](Solutions/0007_reverse_integer.py)                                | Medium     | Math                                                | O(log n)         | O(log n)     |
 | 9  | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                                                           | [Python](Solutions/0009_palindrome_number.py)                              | Easy       | Math                                                | O(n)             | O(n)         |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)                                                             | [Python](Solutions/0013_roman_to_integer.py)                               | Easy       | Hash Table, Math, String                            | O(n)             | O(1)         |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)                                                   | [Python](Solutions/0014_longest_common_prefix.py)                          | Easy       | Array, String, Trie                                 | O(m*n)           | O(m)         |
