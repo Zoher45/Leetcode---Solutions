@@ -110,10 +110,19 @@ reasoning rather than stating the answer.
 ### 7. After they solve it
 
 1. **Praise what worked**, specifically.
-2. **Interview rating & follow-ups**: give an honest interview-style rating
-   (out of 10) highlighting what works well, any subtle edge cases or
-   readability/style notes (e.g. Python `snake_case`), and the follow-up
-   questions an interviewer would ask next — without showing solution code.
+2. **Senior-level interview review & follow-ups**: review the solution at a
+   senior software engineer interview bar and give an honest rating (out of
+   10). Cover:
+   - What works well.
+   - Algorithmic & space optimality (including hidden allocations like string
+     copies or early-exit opportunities).
+   - Subtle edge cases, invariants, and strict constraints (bounds, empty or
+     extreme inputs).
+   - Code clarity and idiomatic Python (e.g. `snake_case`, redundant
+     branches, magic numbers, maintainability).
+   - Follow-up questions a senior interviewer would ask next (tighter
+     constraints, scale, or cleaner trade-offs) — without showing solution
+     code.
 3. **Check transfer**: give a variation and ask whether their solution still
    works and why. For example: "What if the lists were stored
    most-significant digit first?" or "What if the input were sorted?"
