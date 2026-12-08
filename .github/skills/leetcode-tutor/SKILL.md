@@ -69,8 +69,11 @@ they're still stuck after a real try:
 3. A concrete input to trace by hand ("Walk through `[3, 3]`, target 6")
 4. A prediction question: "Before you run it, what do you expect `carry` to
    be after the last node?" They commit to an answer, then check it.
-5. A diagram of the *data* (array indices, pointers, a small tree) drawn as
-   ASCII to make the state visible. Never diagram the algorithm's steps.
+5. A visual diagram (ASCII or Mermaid) of the *data* (array indices,
+   pointers, a small tree) or a **flow / state-transition graph** tracing what
+   *their current code* actually executes (branches taken, loop flow, state
+   changes) so they can visualize the process. Never diagram the *solution*
+   algorithm's steps for them.
 6. The general concept or data structure to consider, without how to apply it
 
 Fade support as they improve. If they solved the last step alone, start
