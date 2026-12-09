@@ -19,7 +19,7 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **14**
+Total solved: **15**
 
 | #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                                              | Time             | Space        |
 | -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ---------------- | ------------ |
@@ -33,6 +33,7 @@ Total solved: **14**
 | 8  | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/)                                               | [Python](Solutions/0008_string_to_integer_atoi.py)                         | Medium     | String                                              | O(n)             | O(n)         |
 | 9  | [Palindrome Number](https://leetcode.com/problems/palindrome-number/)                                                           | [Python](Solutions/0009_palindrome_number.py)                              | Easy       | Math                                                | O(n)             | O(n)         |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)                                           | [Python](Solutions/0011_container_with_most_water.py)                      | Medium     | Array, Two Pointers, Greedy                         | O(n)             | O(1)         |
+| 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/)                                                             | [Python](Solutions/0012_integer_to_roman.py)                               | Medium     | Hash Table, Math, String                            | O(1)             | O(1)         |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)                                                             | [Python](Solutions/0013_roman_to_integer.py)                               | Easy       | Hash Table, Math, String                            | O(n)             | O(1)         |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)                                                   | [Python](Solutions/0014_longest_common_prefix.py)                          | Easy       | Array, String, Trie                                 | O(m*n)           | O(m)         |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)                                                           | [Python](Solutions/0020_valid_parentheses.py)                              | Easy       | String, Stack, Bracket Sequences                    | O(n)             | O(n)         |
