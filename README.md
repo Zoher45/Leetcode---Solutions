@@ -19,7 +19,7 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **15**
+Total solved: **16**
 
 | #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                                              | Time             | Space        |
 | -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ---------------- | ------------ |
@@ -36,6 +36,7 @@ Total solved: **15**
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/)                                                             | [Python](Solutions/0012_integer_to_roman.py)                               | Medium     | Hash Table, Math, String                            | O(1)             | O(1)         |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/)                                                             | [Python](Solutions/0013_roman_to_integer.py)                               | Easy       | Hash Table, Math, String                            | O(n)             | O(1)         |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)                                                   | [Python](Solutions/0014_longest_common_prefix.py)                          | Easy       | Array, String, Trie                                 | O(m*n)           | O(m)         |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/)                                                                                     | [Python](Solutions/0015_3sum.py)                                           | Medium     | Array, Two Pointers, Sorting                        | O(n^2)           | O(n)         |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)                                                           | [Python](Solutions/0020_valid_parentheses.py)                              | Easy       | String, Stack, Bracket Sequences                    | O(n)             | O(n)         |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                                 | [Python](Solutions/0021_merge_two_sorted_lists.py)                         | Easy       | Linked List, Recursion                              | O(n+m)           | O(1)         |
 
