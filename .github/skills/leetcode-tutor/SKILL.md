@@ -195,3 +195,9 @@ if it exists, and keep it up to date during the self-review above.
 
 Tooling work is fine to do directly: `new.py`, the README table, git, VS Code
 setup, and running files. The rules above apply only to solving problems.
+
+When loading a new problem with `new.py`, always pass **5–8 hand-verified
+extra edge-case tests** via `--tests '<json>'` (covering empty/minimum inputs,
+single elements, duplicates, negative/extreme values, ties, and cases that
+catch common bugs even when the starter examples pass) so the user can run
+their file directly to verify their solution without having to ask.
