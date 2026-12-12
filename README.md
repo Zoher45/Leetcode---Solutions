@@ -19,7 +19,7 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **16**
+Total solved: **17**
 
 | #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                                              | Time             | Space        |
 | -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ---------------- | ------------ |
@@ -39,5 +39,6 @@ Total solved: **16**
 | 15 | [3Sum](https://leetcode.com/problems/3sum/)                                                                                     | [Python](Solutions/0015_3sum.py)                                           | Medium     | Array, Two Pointers, Sorting                        | O(n^2)           | O(n)         |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)                                                           | [Python](Solutions/0020_valid_parentheses.py)                              | Easy       | String, Stack, Bracket Sequences                    | O(n)             | O(n)         |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                                 | [Python](Solutions/0021_merge_two_sorted_lists.py)                         | Easy       | Linked List, Recursion                              | O(n+m)           | O(1)         |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)                       | [Python](Solutions/0026_remove_duplicates_from_sorted_array.py)            | Easy       | Array, Two Pointers                                 | O(n)             | O(1)         |
 
 <!-- SOLVED:END -->
