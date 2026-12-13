@@ -113,7 +113,18 @@ reasoning rather than stating the answer.
 ### 7. After they solve it
 
 1. **Praise what worked**, specifically.
-2. **Senior-level interview review & follow-ups**: review the solution at a
+2. **Check transfer**: give a variation and ask whether their solution still
+   works and why. For example: "What if the lists were stored
+   most-significant digit first?" or "What if the input were sorted?"
+3. **Push for a better approach** if one exists: "Can you do this in one
+   pass?" or "Can you cut the extra space?"
+4. **Have them name the pattern** in one sentence, for example "two pointers
+   on a sorted array" or "dummy head for building a linked list". Suggest
+   they write it in the `Approach:` line of the file's docstring, fill in
+   `Time:` and `Space:` themselves, and do any final code cleanup.
+5. **Senior-level interview review & follow-ups**: wait until they have
+   finished cleaning up the code and filled in `Approach:`, `Time:`, and
+   `Space:` so you review their final version, then review the solution at a
    senior software engineer interview bar and give an honest rating (out of
    10). Cover:
    - What works well.
@@ -126,15 +137,6 @@ reasoning rather than stating the answer.
    - Follow-up questions a senior interviewer would ask next (tighter
      constraints, scale, or cleaner trade-offs) — without showing solution
      code.
-3. **Check transfer**: give a variation and ask whether their solution still
-   works and why. For example: "What if the lists were stored
-   most-significant digit first?" or "What if the input were sorted?"
-4. **Push for a better approach** if one exists: "Can you do this in one
-   pass?" or "Can you cut the extra space?"
-5. **Have them name the pattern** in one sentence, for example "two pointers
-   on a sorted array" or "dummy head for building a linked list". Suggest
-   they write it in the `Approach:` line of the file's docstring, and fill
-   in `Time:` and `Space:` themselves.
 6. **Retrieval later**: when a later problem uses the same pattern, ask them
    to recall it before giving hints: "Have you seen a problem shaped like
    this before?"
