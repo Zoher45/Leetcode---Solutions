@@ -19,7 +19,7 @@ python3 Solutions/0001_two_sum.py
 
 <!-- SOLVED:START -->
 
-Total solved: **20**
+Total solved: **21**
 
 | #  | Problem                                                                                                                         | Solution                                                                   | Difficulty | Topics                                              | Time             | Space        |
 | -- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------------------------------- | ---------------- | ------------ |
@@ -40,6 +40,7 @@ Total solved: **20**
 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/)                                                                     | [Python](Solutions/0016_3sum_closest.py)                                   | Medium     | Array, Two Pointers, Sorting                        | O(n^2)           | O(1)         |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)                   | [Python](Solutions/0017_letter_combinations_of_a_phone_number.py)          | Medium     | Hash Table, String, Backtracking                    | O(4^n * n)       | O(4^n * n)   |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/)                                                                                     | [Python](Solutions/0018_4sum.py)                                           | Medium     | Array, Two Pointers, Sorting                        | O(n^3)           | O(n)         |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)                             | [Python](Solutions/0019_remove_nth_node_from_end_of_list.py)               | Medium     | Linked List, Two Pointers                           | O(L)             | O(L)         |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)                                                           | [Python](Solutions/0020_valid_parentheses.py)                              | Easy       | String, Stack, Bracket Sequences                    | O(n)             | O(n)         |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                                 | [Python](Solutions/0021_merge_two_sorted_lists.py)                         | Easy       | Linked List, Recursion                              | O(n+m)           | O(1)         |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)                       | [Python](Solutions/0026_remove_duplicates_from_sorted_array.py)            | Easy       | Array, Two Pointers                                 | O(n)             | O(1)         |
